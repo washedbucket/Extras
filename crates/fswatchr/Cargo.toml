@@ -1,0 +1,17 @@
+[package]
+name = "fswatchr"
+description = "Cascade's own file watching: inotify, FSEvents and ReadDirectoryChangesW, with no outside crates."
+version = "8.0.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "notify"
+
+[features]
+default = ["macos_fsevent"]
+macos_fsevent = []
+macos_kqueue = []
+serde = []

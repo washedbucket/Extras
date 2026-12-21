@@ -1,0 +1,10 @@
+[package]
+name = "blankderive"
+version = "0.3.0"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own noop_proc_macro: derives Serialize and Deserialize and the wasm_bindgen attribute that do nothing."
+
+[lib]
+name = "noop_proc_macro"
+proc-macro = true

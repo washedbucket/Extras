@@ -1,0 +1,28 @@
+[package]
+name = "argwise"
+description = "Cascade's own command-line parsing: the builder model, the derive traits and help output, with no outside crates."
+version = "4.5.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "clap"
+
+[features]
+default = ["derive"]
+derive = []
+env = []
+std = []
+help = []
+usage = []
+error-context = []
+suggestions = []
+color = []
+wrap_help = []
+string = []
+cargo = []
+
+[dependencies]
+clap_derive = { package = "argwise-derive", path = "../argwise-derive" }

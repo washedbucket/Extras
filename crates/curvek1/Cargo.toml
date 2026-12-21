@@ -1,0 +1,12 @@
+[package]
+name = "curvek1"
+description = "The secp256k1 part of extras, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+extras-p256 = { path = "../extras-p256" }
+extras-zeroize = { path = "../extras-zeroize" }

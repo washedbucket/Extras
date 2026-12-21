@@ -1,0 +1,10 @@
+[package]
+name = "coldpath"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own stand-in for simd_helpers: cold_for_target_arch leaves the function as it is."
+
+[lib]
+name = "simd_helpers"
+proc-macro = true

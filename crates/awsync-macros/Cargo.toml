@@ -1,0 +1,12 @@
+[package]
+name = "awsync-macros"
+description = "The #[tokio::main] and #[tokio::test] attributes for Cascade's own tokio, written on the bare proc_macro API."
+version = "2.5.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "tokio_macros"
+proc-macro = true

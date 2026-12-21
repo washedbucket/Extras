@@ -1,0 +1,11 @@
+[package]
+name = "tray"
+description = "Cascade's own Linux tray icon: StatusNotifierItem and dbusmenu over D-Bus, libdbus opened at run time, no helper program"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[lib]
+path = "src/lib.rs"

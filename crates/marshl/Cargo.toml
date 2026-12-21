@@ -1,0 +1,20 @@
+[package]
+name = "marshl"
+version = "1.0.219"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own serialization framework, mirroring serde's data model."
+
+[lib]
+name = "serde"
+
+[features]
+default = ["std"]
+std = []
+alloc = []
+rc = []
+derive = ["dep:serde_derive"]
+unstable = []
+
+[dependencies]
+serde_derive = { package = "marshl-derive", path = "../marshl-derive", version = "1.0.219", optional = true }

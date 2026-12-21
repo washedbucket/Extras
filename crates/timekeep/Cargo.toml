@@ -1,0 +1,22 @@
+[package]
+name = "timekeep"
+description = "Cascade's own dates and times: DateTime with Utc, Local and FixedOffset, naive types, durations, strftime formatting and parsing, with no outside crates."
+version = "0.4.41"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "chrono"
+
+[features]
+default = ["clock", "std"]
+clock = []
+std = []
+serde = ["dep:serde"]
+alloc = []
+now = []
+
+[dependencies]
+serde = { package = "marshl", path = "../marshl", optional = true }

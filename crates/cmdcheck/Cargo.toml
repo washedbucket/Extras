@@ -1,0 +1,11 @@
+[package]
+name = "cmdcheck"
+version = "2.0.17"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own assert_cmd: run a binary of this workspace in a test and check its output."
+
+[lib]
+name = "assert_cmd"
+
+[dependencies]

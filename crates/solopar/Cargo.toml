@@ -1,0 +1,9 @@
+[package]
+name = "solopar"
+version = "1.12.0"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own single-threaded stand-in for rayon: the same calls, run one after another on the calling thread."
+
+[lib]
+name = "rayon"

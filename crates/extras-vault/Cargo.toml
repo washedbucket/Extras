@@ -1,0 +1,23 @@
+[package]
+name = "extras-vault"
+description = "The vault part of extras, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+extras-chacha = { path = "../extras-chacha" }
+extras-fs = { path = "../extras-fs" }
+extras-random = { path = "../extras-random" }
+extras-sha2 = { path = "../extras-sha2" }
+extras-zeroize = { path = "../extras-zeroize" }
+saltvault = { path = "../saltvault" }
+
+[dev-dependencies]
+scratchdir = { path = "../scratchdir" }

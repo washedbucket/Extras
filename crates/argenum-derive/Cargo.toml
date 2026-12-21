@@ -1,0 +1,10 @@
+[package]
+name = "argenum-derive"
+version = "0.3.4"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own arg_enum_proc_macro: the ArgEnum derive (Display, FromStr, variants) for fieldless enums."
+
+[lib]
+name = "arg_enum_proc_macro"
+proc-macro = true

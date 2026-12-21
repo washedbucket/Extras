@@ -1,0 +1,30 @@
+[package]
+name = "awsync"
+description = "Cascade's own async runtime: a drop-in for the part of tokio the workspace uses, with no outside crates."
+version = "1.47.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "tokio"
+
+[features]
+default = []
+full = []
+fs = []
+io-util = []
+io-std = []
+macros = []
+net = []
+rt = []
+rt-multi-thread = []
+signal = []
+sync = []
+time = []
+process = []
+test-util = []
+
+[dependencies]
+tokio-macros = { package = "awsync-macros", path = "../awsync-macros" }

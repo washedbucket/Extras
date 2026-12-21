@@ -1,0 +1,11 @@
+[package]
+name = "sysprobe"
+description = "Cascade's own system information: memory, processors, processes, disks and network interfaces, with no outside crates."
+version = "0.37.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "sysinfo"

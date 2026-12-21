@@ -1,0 +1,25 @@
+[package]
+name = "rasterkit"
+description = "Cascade's own images: buffers, PNG, JPEG, GIF, WebP and BMP decoding and encoding, and resizing, with no outside crates."
+version = "0.25.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "image"
+
+[features]
+default = ["png", "jpeg", "gif", "webp", "bmp"]
+png = []
+jpeg = []
+gif = []
+webp = []
+bmp = []
+ico = []
+tiff = []
+rayon = []
+
+[dependencies]
+zip = { package = "packzip", path = "../packzip" }

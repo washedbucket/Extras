@@ -1,0 +1,17 @@
+[package]
+name = "marshl-json"
+version = "1.0.140"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own JSON for our serde."
+
+[lib]
+name = "serde_json"
+
+[features]
+default = ["std"]
+std = []
+alloc = []
+
+[dependencies]
+serde = { package = "marshl", path = "../marshl", version = "1.0.219" }

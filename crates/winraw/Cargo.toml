@@ -1,0 +1,41 @@
+[package]
+name = "winraw"
+version = "0.61.2"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own raw Win32 declarations: only the ones the workspace calls."
+
+[lib]
+name = "windows_sys"
+
+[features]
+default = []
+core = []
+Win32 = []
+Win32_Foundation = ["Win32"]
+Win32_Graphics = ["Win32"]
+Win32_Graphics_Dwm = ["Win32_Graphics"]
+Win32_Graphics_Gdi = ["Win32_Graphics"]
+Win32_NetworkManagement = ["Win32"]
+Win32_NetworkManagement_IpHelper = ["Win32_NetworkManagement"]
+Win32_Networking = ["Win32"]
+Win32_Networking_WinSock = ["Win32_Networking"]
+Win32_Security = ["Win32"]
+Win32_Security_Authorization = ["Win32_Security"]
+Win32_Security_Isolation = ["Win32_Security"]
+Win32_Storage = ["Win32"]
+Win32_Storage_FileSystem = ["Win32_Storage"]
+Win32_Storage_Xps = ["Win32_Storage"]
+Win32_System = ["Win32"]
+Win32_System_IO = ["Win32_System"]
+Win32_System_JobObjects = ["Win32_System"]
+Win32_System_Pipes = ["Win32_System"]
+Win32_System_Power = ["Win32_System"]
+Win32_System_SystemServices = ["Win32_System"]
+Win32_System_Threading = ["Win32_System"]
+Win32_UI = ["Win32"]
+Win32_UI_Input = ["Win32_UI"]
+Win32_UI_Input_KeyboardAndMouse = ["Win32_UI_Input"]
+Win32_UI_WindowsAndMessaging = ["Win32_UI"]
+
+[dependencies]

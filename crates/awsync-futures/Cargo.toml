@@ -1,0 +1,16 @@
+[package]
+name = "awsync-futures"
+version = "0.3.31"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own future and stream combinators."
+
+[lib]
+name = "futures_util"
+
+[features]
+default = ["std"]
+std = ["alloc"]
+alloc = []
+
+[dependencies]

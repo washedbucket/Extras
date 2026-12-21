@@ -1,0 +1,9 @@
+[package]
+name = "logline"
+version = "0.4.28"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own stand-in for the log crate: the logging macros check their arguments and print nothing."
+
+[lib]
+name = "log"

@@ -1,0 +1,9 @@
+[package]
+name = "ratiolite"
+version = "0.4.2"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own small num-rational: Ratio with Rational32 and Rational64, the basic operations only."
+
+[lib]
+name = "num_rational"

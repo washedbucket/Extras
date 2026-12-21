@@ -1,0 +1,17 @@
+[package]
+name = "rexa"
+version = "1.13.1"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own regular expressions: a Pike VM with Rust regex syntax."
+
+[lib]
+name = "regex"
+
+[features]
+default = ["std", "perf", "unicode"]
+std = []
+perf = []
+unicode = []
+
+[dependencies]

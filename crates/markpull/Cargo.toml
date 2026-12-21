@@ -1,0 +1,16 @@
+[package]
+name = "markpull"
+version = "0.13.4"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own Markdown parser with an HTML renderer."
+
+[lib]
+name = "pulldown_cmark"
+
+[features]
+default = ["html"]
+html = []
+simd = []
+
+[dependencies]

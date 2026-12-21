@@ -1,0 +1,15 @@
+[package]
+name = "parsegrove-cpp"
+description = "A hand-written cpp grammar for Cascade's own tree-sitter: definitions and calls with tree-sitter's node kinds."
+version = "0.24.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "tree_sitter_cpp"
+
+[dependencies]
+tree-sitter = { package = "parsegrove", path = "../parsegrove" }
+tree-sitter-c = { package = "parsegrove-c", path = "../parsegrove-c" }

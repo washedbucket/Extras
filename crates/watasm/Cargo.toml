@@ -1,0 +1,11 @@
+[package]
+name = "watasm"
+version = "1.235.0"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own WebAssembly text format assembler."
+
+[lib]
+name = "wat"
+
+[dependencies]

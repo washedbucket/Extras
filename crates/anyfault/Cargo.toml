@@ -1,0 +1,11 @@
+[package]
+name = "anyfault"
+description = "Cascade's own anyhow-compatible error type: Error, Result, Context, anyhow!, bail! and ensure!"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,11 @@
+[package]
+name = "mapview"
+description = "Cascade's own read-only file mapping: Mmap and MmapOptions over MapViewOfFile or mmap"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,9 @@
+[package]
+name = "alignwrap"
+version = "0.4.2"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own copy of the aligned crate: a wrapper that gives a value a chosen alignment."
+
+[lib]
+name = "aligned"

@@ -1,0 +1,10 @@
+[package]
+name = "numderive-lite"
+version = "0.4.2"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own num-derive: FromPrimitive and ToPrimitive for enums without data, with no external crates."
+
+[lib]
+name = "num_derive"
+proc-macro = true

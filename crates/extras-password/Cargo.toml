@@ -1,0 +1,13 @@
+[package]
+name = "extras-password"
+description = "The password part of extras, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+anyhow.workspace = true
+extras-vault = { path = "../extras-vault" }
+extras-zeroize = { path = "../extras-zeroize" }

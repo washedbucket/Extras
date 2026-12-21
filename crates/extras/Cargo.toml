@@ -1,0 +1,39 @@
+[package]
+name = "extras"
+description = "Files, encryption at rest, profiles and encodings shared by the Cascade crates"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+extras-aes = { path = "../extras-aes" }
+extras-chacha = { path = "../extras-chacha" }
+extras-fs = { path = "../extras-fs" }
+extras-vault = { path = "../extras-vault" }
+extras-x25519 = { path = "../extras-x25519" }
+extras-ed25519 = { path = "../extras-ed25519" }
+extras-encoding = { path = "../extras-encoding" }
+extras-languages = { path = "../extras-languages" }
+extras-p256 = { path = "../extras-p256" }
+extras-rsa = { path = "../extras-rsa" }
+extras-mcp = { path = "../extras-mcp" }
+extras-password = { path = "../extras-password" }
+extras-zip = { path = "../extras-zip" }
+extras-lz = { path = "../extras-lz" }
+extras-digest = { path = "../extras-digest" }
+extras-blake2b = { path = "../extras-blake2b" }
+extras-sha2 = { path = "../extras-sha2" }
+extras-random = { path = "../extras-random" }
+extras-zeroize = { path = "../extras-zeroize" }
+extras-flate = { path = "../extras-flate" }
+extras-profile = { path = "../extras-profile" }
+extras-store = { path = "../extras-store" }
+tomlet = { path = "../tomlet" }
+yamlet = { path = "../yamlet" }
+runeset = { path = "../runeset" }
+saltvault = { path = "../saltvault" }
+spongehash = { path = "../spongehash" }
+curvek1 = { path = "../curvek1" }
+scratchdir = { path = "../scratchdir" }

@@ -1,0 +1,10 @@
+[package]
+name = "profstub"
+version = "1.0.17"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own stand-in for profiling: the scope and function macros do nothing."
+
+[lib]
+name = "profiling"
+proc-macro = true

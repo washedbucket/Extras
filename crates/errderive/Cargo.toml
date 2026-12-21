@@ -1,0 +1,10 @@
+[package]
+name = "errderive"
+version = "2.0.17"
+edition = "2021"
+license = "BSD-3-Clause"
+description = "Cascade's own thiserror: derive(Error) with #[error(\"...\")] messages for plain enums and structs, no external crates."
+
+[lib]
+name = "thiserror"
+proc-macro = true

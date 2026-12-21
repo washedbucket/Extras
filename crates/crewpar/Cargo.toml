@@ -1,0 +1,11 @@
+[package]
+name = "crewpar"
+description = "Cascade's own data-parallel iterators over std threads: par_iter, par_chunks, into_par_iter and the adapters the workspace uses"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[lib]
+path = "src/lib.rs"

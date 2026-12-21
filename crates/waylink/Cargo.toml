@@ -1,0 +1,15 @@
+[package]
+name = "waylink"
+version = "2.5.4"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own WHATWG URL parser."
+
+[lib]
+name = "url"
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]

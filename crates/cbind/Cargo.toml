@@ -1,0 +1,16 @@
+[package]
+name = "cbind"
+version = "0.2.177"
+edition = "2024"
+license = "BSD-3-Clause"
+description = "Cascade's own raw C library declarations: only the ones the workspace calls."
+
+[lib]
+name = "libc"
+
+[features]
+default = ["std"]
+std = []
+extra_traits = []
+
+[dependencies]

@@ -1,0 +1,11 @@
+[package]
+name = "parsegrove"
+description = "Cascade's own syntax trees: the tree-sitter Parser/Tree/Node API over hand-written grammars, with no outside crates."
+version = "0.25.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "tree_sitter"

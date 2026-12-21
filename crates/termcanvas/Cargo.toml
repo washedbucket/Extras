@@ -1,0 +1,19 @@
+[package]
+name = "termcanvas"
+description = "Cascade's own terminal user interface library: layout, styled text, widgets and a diffing terminal, with no outside crates."
+version = "0.30.2"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "ratatui"
+
+[features]
+default = ["crossterm"]
+crossterm = []
+layout-cache = []
+
+[dependencies]
+crossterm = { package = "termwire", path = "../termwire" }

@@ -1,0 +1,15 @@
+[package]
+name = "parsegrove-typescript"
+description = "A hand-written typescript grammar for Cascade's own tree-sitter: definitions and calls with tree-sitter's node kinds."
+version = "0.24.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "tree_sitter_typescript"
+
+[dependencies]
+tree-sitter = { package = "parsegrove", path = "../parsegrove" }
+tree-sitter-javascript = { package = "parsegrove-javascript", path = "../parsegrove-javascript" }

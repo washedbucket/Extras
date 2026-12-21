@@ -1,0 +1,12 @@
+[package]
+name = "extras-zip"
+description = "The zip part of extras, split out so it builds on its own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[dependencies]
+anyhow.workspace = true
+extras-flate = { path = "../extras-flate" }

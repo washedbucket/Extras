@@ -1,0 +1,11 @@
+[package]
+name = "dylink"
+description = "Cascade's own dynamic library loader: Library, Symbol and Error over LoadLibrary or dlopen"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,19 @@
+[package]
+name = "pagepdf"
+description = "Cascade's own PDF reading and writing: objects, xref tables and streams, filters, pages, text and images, with no outside crates."
+version = "0.45.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+name = "lopdf"
+
+[features]
+default = []
+chrono = []
+time = []
+
+[dependencies]
+zip = { package = "packzip", path = "../packzip" }

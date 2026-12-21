@@ -1,0 +1,18 @@
+[package]
+name = "extras-arduino"
+description = "The bare-metal part of extras as a C library, for Arduino and other boards without an operating system"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license = "BSD-3-Clause"
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+extras-blake2b = { path = "../extras-blake2b" }
+extras-ed25519 = { path = "../extras-ed25519" }
+extras-sha2 = { path = "../extras-sha2" }
+extras-x25519 = { path = "../extras-x25519" }
+spongehash = { path = "../spongehash" }

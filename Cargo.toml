@@ -1,0 +1,114 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/alignwrap",
+    "crates/anyfault",
+    "crates/argenum-derive",
+    "crates/argwise",
+    "crates/argwise-derive",
+    "crates/awsync",
+    "crates/awsync-futures",
+    "crates/awsync-macros",
+    "crates/blankderive",
+    "crates/cbind",
+    "crates/cmdcheck",
+    "crates/coldpath",
+    "crates/crewpar",
+    "crates/curvek1",
+    "crates/dylink",
+    "crates/errderive",
+    "crates/extras",
+    "crates/extras-aes",
+    "crates/extras-arduino",
+    "crates/extras-blake2b",
+    "crates/extras-chacha",
+    "crates/extras-digest",
+    "crates/extras-ed25519",
+    "crates/extras-encoding",
+    "crates/extras-flate",
+    "crates/extras-fs",
+    "crates/extras-languages",
+    "crates/extras-lz",
+    "crates/extras-mcp",
+    "crates/extras-p256",
+    "crates/extras-password",
+    "crates/extras-profile",
+    "crates/extras-random",
+    "crates/extras-rsa",
+    "crates/extras-sha2",
+    "crates/extras-store",
+    "crates/extras-vault",
+    "crates/extras-x25519",
+    "crates/extras-zeroize",
+    "crates/extras-zip",
+    "crates/fswatchr",
+    "crates/gpucompute",
+    "crates/logline",
+    "crates/mapview",
+    "crates/markpull",
+    "crates/marshl",
+    "crates/marshl-derive",
+    "crates/marshl-json",
+    "crates/numderive-lite",
+    "crates/packzip",
+    "crates/pagepdf",
+    "crates/parsegrove",
+    "crates/parsegrove-c",
+    "crates/parsegrove-cpp",
+    "crates/parsegrove-go",
+    "crates/parsegrove-java",
+    "crates/parsegrove-javascript",
+    "crates/parsegrove-python",
+    "crates/parsegrove-rust",
+    "crates/parsegrove-typescript",
+    "crates/profstub",
+    "crates/ptyport",
+    "crates/rasterkit",
+    "crates/ratiolite",
+    "crates/rexa",
+    "crates/runeset",
+    "crates/saltvault",
+    "crates/scratchdir",
+    "crates/solopar",
+    "crates/spongehash",
+    "crates/sysprobe",
+    "crates/termcanvas",
+    "crates/termwire",
+    "crates/timekeep",
+    "crates/tray",
+    "crates/tomlet",
+    "crates/watasm",
+    "crates/waylink",
+    "crates/winraw",
+    "crates/yamlet",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+repository = "https://github.com/washedbucket/extras"
+
+[workspace.dependencies]
+anyhow = { package = "anyfault", path = "crates/anyfault", version = "0.1.0" }
+clap = { package = "argwise", path = "crates/argwise", features = ["derive"] }
+serde = { package = "marshl", path = "crates/marshl", features = ["derive"] }
+serde_json = { package = "marshl-json", path = "crates/marshl-json" }
+
+[profile.release]
+# No debug info, debug assertions or overflow checks: the release defaults.
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+[profile.release-fast]
+inherits = "release"
+lto = "fat"
+codegen-units = 1
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
